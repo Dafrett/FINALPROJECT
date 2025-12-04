@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+   <title>TaskFlow Solutions | Task Manager</title>
+   <link rel="stylesheet" href="CSS/styles.css"/> 
+   <script src="JS/taskmanagerscript.js" defer></script>
+ 
+</head>
+<body>
+    <main>
+    <h1>TaskFlow Solutions | Task Manager</h1>
+
+
+        <!-- Table generation -->
+
+        <div id="taskmanager">
+        
+        <hr>
+        
+        </div>
+
+        <!-- Form -->
+       <section>
+            <h3>Add New Task:</h3>
+            
+
+        <form id="newTaskForm">
+            <div>
+                <label for="taskName">Task:</label>
+                <input type="text" id="taskName" required>
+            </div>
+<br>
+            <div>
+                <label for="taskPriority">Priority:</label>
+                <select id="taskPriority">
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+            </div>
+<br>
+            <div>
+                <label for="taskDate">Date:</label>
+                <input type="date" id="taskDate">
+            </div>
+<br>
+            <div>
+                <label>
+                    Important:
+                    <input type="checkbox" id="taskImportant" >
+                    
+                </label>
+            </div>
+<br>
+           <button type="submit">Add New Task</button>
+
+        </form>
+        </section>
+
+
+
+
+
+
+
+
+</main>
+</body>
+</html>
+

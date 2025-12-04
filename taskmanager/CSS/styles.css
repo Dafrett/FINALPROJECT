@@ -1,0 +1,111 @@
+/* CSS RESET */
+
+body, html, header, nav, main, footer, h1, h2, div, img, ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+
+/* Background Color */
+h1, h3 {
+    background-color: orange;
+}
+
+/* Priority Colors */
+
+.priority-low {
+    background-color: #75eb91;
+    font-weight: bold;
+}
+
+.priority-medium {
+    background-color: #fff36f;
+    font-weight: bold;
+}
+
+.priority-high {
+    background-color: #ffc56e;
+    font-weight: bold;
+}
+
+/* important and completed */
+
+.important {
+    background-color: #ff5c69;
+    font-weight: bold;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: gray;
+}
+
+
+/* table style */
+
+td {
+    padding: 5px 10px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+table { 
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #ddd;
+}
+
+#taskManager {
+    overflow-x: auto;
+}
+/* form style */
+
+form#newTaskForm {
+    max-width: 400px;
+    width: 90%;
+    margin: 1em auto;
+    padding: 1em;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #ffe6bb;
+}
+
+form#newTaskForm div {
+    margin-bottom: 0.75em;
+}
+
+form#newTaskForm label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.25em;
+}
+
+form#newTaskForm input, form#newTaskForm select {
+    width: 100%;
+    padding: 0.5em;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+form#newTaskForm button {
+    display: block;
+    width: 50%;
+    max-width: 200px;
+    margin: 0.5em auto 0 auto;
+    padding: 0.5em 1em;
+    border: none;
+    border-radius: 4px;
+    background-color: orange;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+form#newTaskForm button:hover {
+    background-color: #a06645;
+}
